@@ -1,0 +1,10 @@
+pluginManagement {
+    repositories {
+        google()          // Google 插件仓库，必须有
+        mavenCentral()
+        gradlePluginPortal()
+    }
+}
+rootProject.name = 'AffectSDK'
+include ':affect-sdk'
+include ':sample-app'

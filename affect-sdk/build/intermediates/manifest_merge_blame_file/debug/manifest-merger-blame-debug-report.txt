@@ -1,0 +1,43 @@
+1<?xml version="1.0" encoding="utf-8"?>
+2<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+3    package="com.affect.sdk" >
+4
+5    <uses-sdk android:minSdkVersion="21" />
+6
+7    <!-- 网络权限 -->
+8    <uses-permission android:name="android.permission.INTERNET" />
+8-->D:\Jetbrains\IdeaProjects\emotion_sdk\affect-sdk\src\main\AndroidManifest.xml:5:5-67
+8-->D:\Jetbrains\IdeaProjects\emotion_sdk\affect-sdk\src\main\AndroidManifest.xml:5:22-64
+9    <uses-permission android:name="android.permission.ACCESS_NETWORK_STATE" />
+9-->D:\Jetbrains\IdeaProjects\emotion_sdk\affect-sdk\src\main\AndroidManifest.xml:6:5-79
+9-->D:\Jetbrains\IdeaProjects\emotion_sdk\affect-sdk\src\main\AndroidManifest.xml:6:22-76
+10
+11    <!-- 相机权限 -->
+12    <uses-permission android:name="android.permission.CAMERA" />
+12-->D:\Jetbrains\IdeaProjects\emotion_sdk\affect-sdk\src\main\AndroidManifest.xml:9:5-65
+12-->D:\Jetbrains\IdeaProjects\emotion_sdk\affect-sdk\src\main\AndroidManifest.xml:9:22-62
+13
+14    <uses-feature android:name="android.hardware.camera.any" />
+14-->D:\Jetbrains\IdeaProjects\emotion_sdk\affect-sdk\src\main\AndroidManifest.xml:10:5-64
+14-->D:\Jetbrains\IdeaProjects\emotion_sdk\affect-sdk\src\main\AndroidManifest.xml:10:19-61
+15
+16    <!-- 录音权限 -->
+17    <uses-permission android:name="android.permission.RECORD_AUDIO" />
+17-->D:\Jetbrains\IdeaProjects\emotion_sdk\affect-sdk\src\main\AndroidManifest.xml:13:5-71
+17-->D:\Jetbrains\IdeaProjects\emotion_sdk\affect-sdk\src\main\AndroidManifest.xml:13:22-68
+18
+19    <!-- 文件存储权限 -->
+20    <uses-permission
+20-->D:\Jetbrains\IdeaProjects\emotion_sdk\affect-sdk\src\main\AndroidManifest.xml:16:5-17:38
+21        android:name="android.permission.WRITE_EXTERNAL_STORAGE"
+21-->D:\Jetbrains\IdeaProjects\emotion_sdk\affect-sdk\src\main\AndroidManifest.xml:16:22-78
+22        android:maxSdkVersion="28" />
+22-->D:\Jetbrains\IdeaProjects\emotion_sdk\affect-sdk\src\main\AndroidManifest.xml:17:9-35
+23    <uses-permission
+23-->D:\Jetbrains\IdeaProjects\emotion_sdk\affect-sdk\src\main\AndroidManifest.xml:18:5-19:38
+24        android:name="android.permission.READ_EXTERNAL_STORAGE"
+24-->D:\Jetbrains\IdeaProjects\emotion_sdk\affect-sdk\src\main\AndroidManifest.xml:18:22-77
+25        android:maxSdkVersion="32" />
+25-->D:\Jetbrains\IdeaProjects\emotion_sdk\affect-sdk\src\main\AndroidManifest.xml:19:9-35
+26
+27</manifest>

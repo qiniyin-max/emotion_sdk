@@ -1,0 +1,6 @@
+com.affect.sdk.sample.test.sample-app-jetified-annotation-experimental-1.3.1-0 C:\Users\65304\.gradle\caches\transforms-3\a946fe7361876b6c4568373ac2e81970\transformed\jetified-annotation-experimental-1.3.1\res
+com.affect.sdk.sample.test.sample-app-jetified-core-1.5.0-1 C:\Users\65304\.gradle\caches\transforms-3\fdd75417e144ef36b52457a85afc934b\transformed\jetified-core-1.5.0\res
+com.affect.sdk.sample.test.sample-app-androidTest-2 D:\Jetbrains\IdeaProjects\emotion_sdk\sample-app\build\generated\res\resValues\androidTest\debug
+com.affect.sdk.sample.test.sample-app-mergeDebugAndroidTestResources-3 D:\Jetbrains\IdeaProjects\emotion_sdk\sample-app\build\intermediates\incremental\debugAndroidTest\mergeDebugAndroidTestResources\merged.dir
+com.affect.sdk.sample.test.sample-app-mergeDebugAndroidTestResources-4 D:\Jetbrains\IdeaProjects\emotion_sdk\sample-app\build\intermediates\incremental\debugAndroidTest\mergeDebugAndroidTestResources\stripped.dir
+com.affect.sdk.sample.test.sample-app-merged_res-5 D:\Jetbrains\IdeaProjects\emotion_sdk\sample-app\build\intermediates\merged_res\debugAndroidTest

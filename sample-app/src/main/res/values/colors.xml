@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- 主色调（对应styles中的colorPrimary） -->
+    <color name="colorPrimary">#4299e1</color>
+    <!-- 状态栏颜色（可选，可自定义） -->
+    <color name="statusBarColor">#4299e1</color>
+    <!-- 其他之前布局中用到的颜色（统一管理） -->
+    <color name="textPrimary">#2d3748</color>
+    <color name="textSecondary">#718096</color>
+    <color name="background">#f8f9fa</color>
+    <color name="divider">#e2e8f0</color>
+</resources>

@@ -1,0 +1,90 @@
+[
+    {
+        "merged": "C:\\Users\\65304\\.gradle\\daemon\\8.0\\com.affect.sdk.sample.sample-app-merged_res-37:\\mipmap-xxxhdpi_ic_launcher.png.flat",
+        "source": "C:\\Users\\65304\\.gradle\\daemon\\8.0\\com.affect.sdk.sample.sample-app-main-39:\\mipmap-xxxhdpi\\ic_launcher.png"
+    },
+    {
+        "merged": "C:\\Users\\65304\\.gradle\\daemon\\8.0\\com.affect.sdk.sample.sample-app-merged_res-37:\\drawable_bg_neon_btn.xml.flat",
+        "source": "C:\\Users\\65304\\.gradle\\daemon\\8.0\\com.affect.sdk.sample.sample-app-main-39:\\drawable\\bg_neon_btn.xml"
+    },
+    {
+        "merged": "C:\\Users\\65304\\.gradle\\daemon\\8.0\\com.affect.sdk.sample.sample-app-merged_res-37:\\drawable_gradient_3.xml.flat",
+        "source": "C:\\Users\\65304\\.gradle\\daemon\\8.0\\com.affect.sdk.sample.sample-app-main-39:\\drawable\\gradient_3.xml"
+    },
+    {
+        "merged": "C:\\Users\\65304\\.gradle\\daemon\\8.0\\com.affect.sdk.sample.sample-app-merged_res-37:\\anim_pulse_neon.xml.flat",
+        "source": "C:\\Users\\65304\\.gradle\\daemon\\8.0\\com.affect.sdk.sample.sample-app-main-39:\\anim\\pulse_neon.xml"
+    },
+    {
+        "merged": "C:\\Users\\65304\\.gradle\\daemon\\8.0\\com.affect.sdk.sample.sample-app-merged_res-37:\\drawable_bg_grid_scan.xml.flat",
+        "source": "C:\\Users\\65304\\.gradle\\daemon\\8.0\\com.affect.sdk.sample.sample-app-main-39:\\drawable\\bg_grid_scan.xml"
+    },
+    {
+        "merged": "C:\\Users\\65304\\.gradle\\daemon\\8.0\\com.affect.sdk.sample.sample-app-merged_res-37:\\drawable_bg_result_box_dark.xml.flat",
+        "source": "C:\\Users\\65304\\.gradle\\daemon\\8.0\\com.affect.sdk.sample.sample-app-main-39:\\drawable\\bg_result_box_dark.xml"
+    },
+    {
+        "merged": "C:\\Users\\65304\\.gradle\\daemon\\8.0\\com.affect.sdk.sample.sample-app-merged_res-37:\\xml_network_security_config.xml.flat",
+        "source": "C:\\Users\\65304\\.gradle\\daemon\\8.0\\com.affect.sdk.sample.sample-app-main-39:\\xml\\network_security_config.xml"
+    },
+    {
+        "merged": "C:\\Users\\65304\\.gradle\\daemon\\8.0\\com.affect.sdk.sample.sample-app-merged_res-37:\\drawable_bg_result_glow.xml.flat",
+        "source": "C:\\Users\\65304\\.gradle\\daemon\\8.0\\com.affect.sdk.sample.sample-app-main-39:\\drawable\\bg_result_glow.xml"
+    },
+    {
+        "merged": "C:\\Users\\65304\\.gradle\\daemon\\8.0\\com.affect.sdk.sample.sample-app-merged_res-37:\\layout_dialog_voice_record.xml.flat",
+        "source": "C:\\Users\\65304\\.gradle\\daemon\\8.0\\com.affect.sdk.sample.sample-app-main-39:\\layout\\dialog_voice_record.xml"
+    },
+    {
+        "merged": "C:\\Users\\65304\\.gradle\\daemon\\8.0\\com.affect.sdk.sample.sample-app-merged_res-37:\\drawable_bg_scifi.xml.flat",
+        "source": "C:\\Users\\65304\\.gradle\\daemon\\8.0\\com.affect.sdk.sample.sample-app-main-39:\\drawable\\bg_scifi.xml"
+    },
+    {
+        "merged": "C:\\Users\\65304\\.gradle\\daemon\\8.0\\com.affect.sdk.sample.sample-app-merged_res-37:\\mipmap-xxxhdpi_img2.png.flat",
+        "source": "C:\\Users\\65304\\.gradle\\daemon\\8.0\\com.affect.sdk.sample.sample-app-main-39:\\mipmap-xxxhdpi\\img2.png"
+    },
+    {
+        "merged": "C:\\Users\\65304\\.gradle\\daemon\\8.0\\com.affect.sdk.sample.sample-app-merged_res-37:\\mipmap-xxxhdpi_img.png.flat",
+        "source": "C:\\Users\\65304\\.gradle\\daemon\\8.0\\com.affect.sdk.sample.sample-app-main-39:\\mipmap-xxxhdpi\\img.png"
+    },
+    {
+        "merged": "C:\\Users\\65304\\.gradle\\daemon\\8.0\\com.affect.sdk.sample.sample-app-merged_res-37:\\layout_activity_main.xml.flat",
+        "source": "C:\\Users\\65304\\.gradle\\daemon\\8.0\\com.affect.sdk.sample.sample-app-main-39:\\layout\\activity_main.xml"
+    },
+    {
+        "merged": "C:\\Users\\65304\\.gradle\\daemon\\8.0\\com.affect.sdk.sample.sample-app-merged_res-37:\\drawable_bg_cool_gradient.xml.flat",
+        "source": "C:\\Users\\65304\\.gradle\\daemon\\8.0\\com.affect.sdk.sample.sample-app-main-39:\\drawable\\bg_cool_gradient.xml"
+    },
+    {
+        "merged": "com.affect.sdk.sample.sample-app-merged_res-37:/layout_activity_main.xml.flat",
+        "source": "com.affect.sdk.sample.sample-app-main-39:/layout/activity_main.xml"
+    },
+    {
+        "merged": "C:\\Users\\65304\\.gradle\\daemon\\8.0\\com.affect.sdk.sample.sample-app-merged_res-37:\\mipmap-xxxhdpi_img_1.png.flat",
+        "source": "C:\\Users\\65304\\.gradle\\daemon\\8.0\\com.affect.sdk.sample.sample-app-main-39:\\mipmap-xxxhdpi\\img_1.png"
+    },
+    {
+        "merged": "C:\\Users\\65304\\.gradle\\daemon\\8.0\\com.affect.sdk.sample.sample-app-merged_res-37:\\drawable_ic_grid.xml.flat",
+        "source": "C:\\Users\\65304\\.gradle\\daemon\\8.0\\com.affect.sdk.sample.sample-app-main-39:\\drawable\\ic_grid.xml"
+    },
+    {
+        "merged": "C:\\Users\\65304\\.gradle\\daemon\\8.0\\com.affect.sdk.sample.sample-app-merged_res-37:\\drawable_bg_result_box.xml.flat",
+        "source": "C:\\Users\\65304\\.gradle\\daemon\\8.0\\com.affect.sdk.sample.sample-app-main-39:\\drawable\\bg_result_box.xml"
+    },
+    {
+        "merged": "C:\\Users\\65304\\.gradle\\daemon\\8.0\\com.affect.sdk.sample.sample-app-merged_res-37:\\mipmap-xxxhdpi_img_3.png.flat",
+        "source": "C:\\Users\\65304\\.gradle\\daemon\\8.0\\com.affect.sdk.sample.sample-app-main-39:\\mipmap-xxxhdpi\\img_3.png"
+    },
+    {
+        "merged": "C:\\Users\\65304\\.gradle\\daemon\\8.0\\com.affect.sdk.sample.sample-app-merged_res-37:\\drawable_gradient_2.xml.flat",
+        "source": "C:\\Users\\65304\\.gradle\\daemon\\8.0\\com.affect.sdk.sample.sample-app-main-39:\\drawable\\gradient_2.xml"
+    },
+    {
+        "merged": "C:\\Users\\65304\\.gradle\\daemon\\8.0\\com.affect.sdk.sample.sample-app-merged_res-37:\\mipmap-xxxhdpi_img_2.png.flat",
+        "source": "C:\\Users\\65304\\.gradle\\daemon\\8.0\\com.affect.sdk.sample.sample-app-main-39:\\mipmap-xxxhdpi\\img_2.png"
+    },
+    {
+        "merged": "C:\\Users\\65304\\.gradle\\daemon\\8.0\\com.affect.sdk.sample.sample-app-merged_res-37:\\drawable_gradient_1.xml.flat",
+        "source": "C:\\Users\\65304\\.gradle\\daemon\\8.0\\com.affect.sdk.sample.sample-app-main-39:\\drawable\\gradient_1.xml"
+    }
+]

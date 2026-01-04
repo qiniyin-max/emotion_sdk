@@ -1,0 +1,14 @@
+<ripple xmlns:android="http://schemas.android.com/apk/res/android"
+        android:color="#33FFFFFF">   <!-- 点击波纹 -->
+    <item>
+        <shape>
+            <gradient
+                    android:angle="135"
+                    android:startColor="#0B0C2A"
+                    android:centerColor="#111338"
+                    android:endColor="#020617"
+                    android:type="linear" />
+            <corners android:radius="0dp" />
+        </shape>
+    </item>
+</ripple>

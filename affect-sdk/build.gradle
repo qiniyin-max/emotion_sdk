@@ -1,0 +1,122 @@
+plugins {
+    id 'com.android.library'
+    id 'maven-publish'
+}
+
+android {
+    namespace 'com.affect.sdk'
+    compileSdk rootProject.ext.compileSdk
+
+    defaultConfig {
+        minSdk rootProject.ext.minSdk
+        targetSdk rootProject.ext.targetSdk
+        versionCode 1
+        versionName "0.3.0"
+
+        testInstrumentationRunner "androidx.test.runner.AndroidJUnitRunner"
+        consumerProguardFiles "consumer-rules.pro"
+    }
+
+    buildTypes {
+        release {
+            minifyEnabled false
+            proguardFiles getDefaultProguardFile('proguard-android-optimize.txt'), 'proguard-rules.pro'
+        }
+    }
+
+    compileOptions {
+        sourceCompatibility JavaVersion.VERSION_1_8
+        targetCompatibility JavaVersion.VERSION_1_8
+    }
+
+    // ① 把 release variant 暴露给 publishing
+    publishing {
+        singleVariant('release') {
+            withSourcesJar()
+        }
+    }
+}
+
+dependencies {
+    implementation "com.squareup.okhttp3:okhttp:${rootProject.ext.okhttpVersion}"
+// 4.x 之后 WebSocket 已合并到核心
+    implementation "com.squareup.okhttp3:okhttp:${rootProject.ext.okhttpVersion}"
+    implementation "com.squareup.moshi:moshi:${rootProject.ext.moshiVersion}"
+    implementation "com.squareup.moshi:moshi-adapters:${rootProject.ext.moshiVersion}"
+    annotationProcessor "com.squareup.moshi:moshi-kotlin-codegen:${rootProject.ext.moshiVersion}"
+    implementation "androidx.camera:camera-camera2:${rootProject.ext.cameraxVersion}"
+    implementation "androidx.camera:camera-lifecycle:${rootProject.ext.cameraxVersion}"
+    implementation "androidx.camera:camera-view:${rootProject.ext.cameraxVersion}"
+    implementation 'androidx.appcompat:appcompat:1.6.1'
+    implementation 'androidx.activity:activity:1.7.2'
+    testImplementation "junit:junit:${rootProject.ext.junitVersion}"
+    androidTestImplementation "androidx.test.ext:junit:${rootProject.ext.androidxJunitVersion}"
+    androidTestImplementation "androidx.test.espresso:espresso-core:${rootProject.ext.espressoVersion}"
+}
+
+// ② 生成额外构件
+task generateJavadoc(type: Javadoc) {
+    source = android.sourceSets.main.java.srcDirs
+    classpath += project.files(android.getBootClasspath().join(File.pathSeparator))
+    destinationDir = file("$buildDir/docs/javadoc")
+    failOnError false
+}
+
+task javadocJar(type: Jar, dependsOn: generateJavadoc) {
+    archiveClassifier.set('javadoc')
+    from generateJavadoc.destinationDir
+}
+
+task sourcesJar(type: Jar) {
+    archiveClassifier.set('sources')
+    from android.sourceSets.main.java.srcDirs
+}
+
+artifacts {
+    archives javadocJar
+    archives sourcesJar
+}
+
+// ③ 等 AGP 生成完 release 组件再配置发布
+afterEvaluate {
+    publishing {
+        publications {
+            release(MavenPublication) {
+                from components.release
+                groupId = 'com.affect.sdk'
+                artifactId = 'affect-sdk'
+                version = '0.3.0'
+
+                artifact sourcesJar
+                artifact javadocJar
+
+                pom {
+                    name = 'Affect SDK'
+                    description = 'Android emotion recognition SDK'
+                    url = 'https://github.com/affect/sdk'
+
+                    licenses {
+                        license {
+                            name = 'The Apache License, Version 2.0'
+                            url = 'http://www.apache.org/licenses/LICENSE-2.0.txt'
+                        }
+                    }
+
+                    developers {
+                        developer {
+                            id = 'affect'
+                            name = 'Affect SDK Team'
+                            email = 'support@affect.com'
+                        }
+                    }
+
+                    scm {
+                        connection = 'scm:git:git://github.com/affect/sdk.git'
+                        developerConnection = 'scm:git:ssh://github.com:affect/sdk.git'
+                        url = 'https://github.com/affect/sdk'
+                    }
+                }
+            }
+        }
+    }
+}

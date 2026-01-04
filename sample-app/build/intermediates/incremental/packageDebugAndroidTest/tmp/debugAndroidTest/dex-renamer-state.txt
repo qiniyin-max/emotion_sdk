@@ -1,0 +1,7 @@
+#Sun Dec 07 17:10:21 CST 2025
+base.1=D\:\\Jetbrains\\IdeaProjects\\emotion_sdk\\sample-app\\build\\intermediates\\dex\\debugAndroidTest\\mergeProjectDexDebugAndroidTest\\0\\classes.dex
+path.1=0/classes.dex
+base.0=D\:\\Jetbrains\\IdeaProjects\\emotion_sdk\\sample-app\\build\\intermediates\\dex\\debugAndroidTest\\mergeExtDexDebugAndroidTest\\classes.dex
+renamed.1=classes2.dex
+renamed.0=classes.dex
+path.0=classes.dex

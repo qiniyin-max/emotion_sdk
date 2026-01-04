@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="background">#f8f9fa</color>
+    <color name="colorPrimary">#4299e1</color>
+    <color name="divider">#e2e8f0</color>
+    <color name="statusBarColor">#4299e1</color>
+    <color name="textPrimary">#2d3748</color>
+    <color name="textSecondary">#718096</color>
+    <string name="app_name">emoAI</string>
+    <string name="btn_analyze_image">上传图片</string>
+    <string name="btn_analyze_text">识别文本</string>
+    <string name="btn_load_audio">上传音频</string>
+    <string name="btn_load_video">上传视频</string>
+    <string name="btn_start_audio_stream">录制音频</string>
+    <string name="btn_start_video_stream">录制视频</string>
+    <string name="error_format">错误: %s</string>
+    <string name="error_network">网络连接错误</string>
+    <string name="error_permission">权限被拒绝</string>
+    <string name="error_processing">处理失败</string>
+    <string name="hint_enter_text">请输入要分析的文本...</string>
+    <string name="result_format">结果: %s (置信度: %.2f)</string>
+    <string name="status_idle">就绪</string>
+    <string name="status_processing">处理中...</string>
+    <string name="status_streaming">流式传输中...</string>
+    <string name="title_audio_emotion">音频识别</string>
+    <string name="title_image_emotion">图像识别</string>
+    <string name="title_stream_audio">音频流式识别</string>
+    <string name="title_stream_video">视频流式识别</string>
+    <string name="title_text_emotion">文本识别</string>
+    <string name="title_video_emotion">视频识别</string>
+    <style name="AppTheme" parent="Theme.MaterialComponents.Light.NoActionBar">
+        
+        <item name="colorPrimary">@color/colorPrimary</item>
+        
+        <item name="android:statusBarColor">@color/statusBarColor</item>
+        
+        <item name="android:navigationBarColor">@color/background</item>
+    </style>
+    <style name="DividerStyle">
+        <item name="android:layout_width">match_parent</item>
+        <item name="android:layout_height">1dp</item>
+        <item name="android:background">?attr/colorOutlineVariant</item>
+    </style>
+</resources>

@@ -1,0 +1,229 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
+        xmlns:app="http://schemas.android.com/apk/res-auto"
+        xmlns:tools="http://schemas.android.com/tools"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:background="#f8f9fa">
+
+    <ScrollView
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:fillViewport="true">
+
+        <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical"
+                android:paddingHorizontal="20dp"
+                android:paddingTop="24dp"
+                android:paddingBottom="24dp">
+
+            <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="@string/title_image_emotion"
+                    android:textSize="20sp"
+                    android:textStyle="bold"
+                    android:textColor="#2d3748"
+                    android:layout_marginBottom="12dp" />
+
+            <com.google.android.material.button.MaterialButton
+                    android:id="@+id/btnAnalyzeImage"
+                    android:layout_width="match_parent"
+                    android:layout_height="50dp"
+                    android:text="@string/btn_analyze_image"
+                    android:textSize="16sp"
+                    app:cornerRadius="12dp"
+                    app:backgroundTint="#4299e1"
+                    app:rippleColor="#63b3ed"
+                    android:layout_marginBottom="20dp" />
+
+            <View
+                    android:layout_width="match_parent"
+                    android:layout_height="1dp"
+                    android:background="#e2e8f0"
+                    android:layout_marginBottom="20dp" />
+
+            <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="@string/title_text_emotion"
+                    android:textSize="20sp"
+                    android:textStyle="bold"
+                    android:textColor="#2d3748"
+                    android:layout_marginBottom="12dp" />
+
+            <com.google.android.material.textfield.TextInputLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    app:boxCornerRadiusBottomEnd="12dp"
+                    app:boxCornerRadiusBottomStart="12dp"
+                    app:boxCornerRadiusTopEnd="12dp"
+                    app:boxCornerRadiusTopStart="12dp"
+                    app:boxStrokeColor="#4299e1"
+                    app:hintTextColor="#718096"
+                    android:layout_marginBottom="12dp"
+                    style="@style/Widget.MaterialComponents.TextInputLayout.OutlinedBox">
+
+                <com.google.android.material.textfield.TextInputEditText
+                        android:id="@+id/editText"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:hint="@string/hint_enter_text"
+                        android:textSize="16sp"
+                        android:padding="12dp"
+                        android:textColor="#2d3748" />
+            </com.google.android.material.textfield.TextInputLayout>
+
+            <com.google.android.material.button.MaterialButton
+                    android:id="@+id/btnAnalyzeText"
+                    android:layout_width="match_parent"
+                    android:layout_height="50dp"
+                    android:text="@string/btn_analyze_text"
+                    android:textSize="16sp"
+                    app:cornerRadius="12dp"
+                    app:backgroundTint="#4299e1"
+                    app:rippleColor="#63b3ed"
+                    android:layout_marginBottom="20dp" />
+
+            <View
+                    android:layout_width="match_parent"
+                    android:layout_height="1dp"
+                    android:background="#e2e8f0"
+                    android:layout_marginBottom="20dp" />
+
+            <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="@string/title_audio_emotion"
+                    android:textSize="20sp"
+                    android:textStyle="bold"
+                    android:textColor="#2d3748"
+                    android:layout_marginBottom="12dp" />
+
+            <com.google.android.material.button.MaterialButton
+                    android:id="@+id/btnUploadAudio"
+                    android:layout_width="match_parent"
+                    android:layout_height="50dp"
+                    android:text="@string/btn_load_audio"
+                    android:textSize="16sp"
+                    app:cornerRadius="12dp"
+                    app:backgroundTint="#38b2ac"
+                    app:rippleColor="#4fd1c5"
+                    android:layout_marginBottom="12dp" />
+
+            <com.google.android.material.button.MaterialButton
+                    android:id="@+id/btnStartAudioStream"
+                    android:layout_width="match_parent"
+                    android:layout_height="50dp"
+                    android:text="@string/btn_start_audio_stream"
+                    android:textSize="16sp"
+                    app:cornerRadius="12dp"
+                    app:backgroundTint="#38b2ac"
+                    app:rippleColor="#4fd1c5"
+                    android:layout_marginBottom="20dp" />
+
+            <View
+                    android:layout_width="match_parent"
+                    android:layout_height="1dp"
+                    android:background="#e2e8f0"
+                    android:layout_marginBottom="20dp" />
+
+            <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="@string/title_video_emotion"
+                    android:textSize="20sp"
+                    android:textStyle="bold"
+                    android:textColor="#2d3748"
+                    android:layout_marginBottom="12dp" />
+
+            <com.google.android.material.button.MaterialButton
+                    android:id="@+id/btnUploadVideo"
+                    android:layout_width="match_parent"
+                    android:layout_height="50dp"
+                    android:text="@string/btn_load_video"
+                    android:textSize="16sp"
+                    app:cornerRadius="12dp"
+                    app:backgroundTint="#9f7aea"
+                    app:rippleColor="#b794f4"
+                    android:layout_marginBottom="12dp" />
+
+            <com.google.android.material.button.MaterialButton
+                    android:id="@+id/btnStartVideoStream"
+                    android:layout_width="match_parent"
+                    android:layout_height="50dp"
+                    android:text="@string/btn_start_video_stream"
+                    android:textSize="16sp"
+                    app:cornerRadius="12dp"
+                    app:backgroundTint="#e53e3e"
+                    app:rippleColor="#fc8181"
+                    android:layout_marginBottom="20dp" />
+
+            <LinearLayout
+                    android:id="@+id/status_bar_layout"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:orientation="horizontal"
+                    android:gravity="center_vertical"
+                    android:layout_marginBottom="12dp">
+
+                <TextView
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="状态:"
+                        android:textStyle="bold"
+                        android:textColor="#2d3748"
+                        android:textSize="16sp"
+                        android:layout_marginEnd="8dp" />
+
+                <TextView
+                        android:id="@+id/txtStatus"
+                        android:layout_width="0dp"
+                        android:layout_height="wrap_content"
+                        android:layout_weight="1"
+                        android:text="@string/status_idle"
+                        android:textStyle="italic"
+                        android:textColor="#718096"
+                        android:textSize="14sp" />
+            </LinearLayout>
+
+
+            <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="分析结果:"
+                    android:textStyle="bold"
+                    android:textColor="#2d3748"
+                    android:textSize="16sp"
+                    android:layout_marginBottom="4dp" />
+
+            <ScrollView
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:minHeight="120dp"
+                    android:layout_marginTop="8dp"
+                    android:layout_marginBottom="8dp"
+                    android:background="@drawable/bg_result_box"
+                    android:elevation="2dp">
+
+                <TextView
+                        android:id="@+id/txtResult"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:text=""
+                        android:textSize="15sp"
+                        android:textColor="#2d3748"
+                        android:textIsSelectable="true" />
+            </ScrollView>
+
+        </LinearLayout>
+    </ScrollView>
+
+    <nl.dionsegijn.konfetti.KonfettiView
+            android:id="@+id/konfettiView"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            tools:ignore="MissingClass" />
+</FrameLayout>
